@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+.conda/
+
+# Packaging and build outputs
+build/
+dist/
+*.egg-info/
+*.spec
+*.exe
+
+# Workframe local state
+.workframe-session.json
+recent.json
+
+# IDE and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local agent/workflow metadata
+.claude/
+.superpowers/
+docs/superpowers/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak

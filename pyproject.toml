@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "workframe"
+version = "1.0.0"
+description = "Terminal reading with work-like disguise skins."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "beautifulsoup4>=4.12",
+    "EbookLib>=0.18",
+    "lxml>=4.9",
+    "PyMuPDF>=1.22.5,<1.23",
+    "textual>=0.86",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4",
+    "pytest-asyncio>=0.23",
+    "textual-dev>=1.7",
+    "pyinstaller>=5.13.2",
+]
+
+[project.scripts]
+wfrm = "workframe.entry:main"
+
+[project.urls]
+Homepage = "https://github.com/dfx1822375/workframe"
+Repository = "https://github.com/dfx1822375/workframe"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+asyncio_mode = "auto"
